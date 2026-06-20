@@ -1,0 +1,11 @@
+{
+  "name": "study-matching-platform",
+  "version": "1.0.0",
+  "description": "University Student Study Matching Platform for Final Project",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y serve .",
+    "start": "npx -y serve ."
+  },
+  "dependencies": {}
+}
